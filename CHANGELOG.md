@@ -6,7 +6,7 @@ All notable changes are listed here. The format follows [Keep a Changelog](https
 
 ### Added
 
-- Tasks cards on the Paseo board show chips under the title for priority (the repository's two highest in the danger and warning colors), size, issue type and mode, at most three with `+N` for the rest, read from the labels and issue type the board already loads (issue #104). Chips are not filters and cannot be switched off yet; linked PR and age are not chips. `README.md`, `README.zh-CN.md`, `docs/board.md` and `docs/design.md` changed.
+- Tasks cards on the Paseo board show chips under the title for priority (the repository's two highest in the danger and warning colors), size, issue type and mode, at most three with `+N` for the rest, read from the labels and issue type the board already loads (issue #104). Chips are not filters and cannot be switched off yet; linked PR and age are not chips.
 
 ### Changed
 
