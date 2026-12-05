@@ -4,6 +4,10 @@ All notable changes are listed here. The format follows [Keep a Changelog](https
 
 ## [Unreleased]
 
+### Fixed
+
+- Headless `agy` implementers and landers now complete a run in a linked worktree (issue #117). The shipped `agy-settings.json` and kit template gain a `git-worktree` group of `write_file` rules for the run's own git directory (`<primary>/.git/worktrees/<name>`) and the shared `objects`, `refs`, `logs` and `packed-refs` of `<primary>/.git`, so `git add`, `commit`, `merge` and `rebase` work without turning the sandbox off; the command rules stay in `write`. Not granted: `.git/config`, `.git/hooks`, the App key and cache directories. New placeholders `{gitdir}` and `{gitcommon}`. Missing command rules are added: `apm-flow issue-state` (implementer, lander), `apm-flow merge-lock` (lander only) and `apm-flow identity check` (every role, read-only). `apm-flow doctor` warns when a repository file lets a role write the worktree but has no git directory rule. Existing files keep working unchanged.
+
 ### Changed
 
 - Formal releases start from `0.6.0` and default to the next patch in the latest released series. Only the GitHub repository owner can authorize the next minor with an Approve review whose body is exactly `/release-minor X.Y.0`. Tagged release builds use the plain version. Later main builds retain their commit hash.
