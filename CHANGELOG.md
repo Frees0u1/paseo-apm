@@ -4,6 +4,10 @@ All notable changes are listed here. The format follows [Keep a Changelog](https
 
 ## [Unreleased]
 
+### Added
+
+- Tasks cards on the Paseo board show chips under the title for priority (the repository's two highest in the danger and warning colors), size, issue type and mode, at most three with `+N` for the rest, read from the labels and issue type the board already loads (issue #104). Chips are not filters and cannot be switched off yet; linked PR and age are not chips.
+
 ### Changed
 
 - Formal releases start from `0.6.0` and default to the next patch in the latest released series. Only the GitHub repository owner can authorize the next minor with an Approve review whose body is exactly `/release-minor X.Y.0`. Tagged release builds use the plain version. Later main builds retain their commit hash.
